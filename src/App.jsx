@@ -84,7 +84,7 @@ function App() {
       {/* Technologies Section */}
       <section className="technologies">
         <div className="technologies-content">
-          <h2 className="technologies-title">Technologies Used</h2>
+          <h2 className="technologies-title">Technologies I've Used as an Engineer</h2>
           
           <div className="technologies-grid">
             <div className="tech-card">
